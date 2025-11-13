@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weatherly</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- <link rel="preload" as="image" href="background1.png"> -->
+</head>
+
+<body>
+
+
+    <div class="container">
+        <header>
+            <div class="navbar">
+                <div class="logo">
+                    <h2>🌦️Weatherly</h2>
+                </div>
+                <nav class="navlinks">
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">Forecast</a></li>
+                        <li><a href="#">About</a></li>
+
+                    </ul>
+                </nav>
+            </div>
+        </header>
+
+
+        <section class="main">
+            <div class="input">
+                <input type="text" placeholder="Enter city name" id="cityInput">
+                <button id="btn">Search</button>
+
+            </div>
+            <div class="results boxes">
+                <div class="temperature box">
+                    <b>Temperature</b>
+                    <div id="temp_inner">
+
+
+                    </div>
+                </div>
+
+                <div class="humidity box"><b>Humidity&Wind</b>
+                    <div id="humidity_inner">
+
+                    </div>
+
+                </div>
+                <div class="description box" id="description"><b>Description</b>
+                    
+                    <div id="description_inner"></div>
+                    
+                </div>
+            </div>
+
+
+        </section>
+        <script src="script.js"></script>
+
+</body>
+</div>
+
+</html>

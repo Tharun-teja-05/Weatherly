@@ -1,0 +1,250 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    /* background-color: rgb(86, 244, 231); */
+    width: 100vw;
+    height: 100dvh;
+    font-family: Arial, sans-serif;
+    /* background-color: aqua; */
+    background-image: url('BACKGROUND4.jpg');
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    background-position: center;
+
+
+}
+
+
+header {
+    /* background-color: black; */
+    /* justify-content: center;
+    align-items: center; */
+    width: 100vw;
+    height: 10vh;
+
+}
+
+.navbar {
+
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 20px;
+    color: orange;
+    padding-top: 20px;
+    font-weight: bolder;
+
+
+}
+
+.navlinks ul {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+
+.navlinks ul li {
+    list-style: none;
+    color: white;
+}
+
+.navlinks ul li a {
+    color: orange;
+    text-decoration: none;
+    font-size: 1.2rem;
+}
+
+
+
+.input {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    padding-top: 10vh;
+
+
+}
+
+.container {
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    
+
+
+}
+.container .input{
+    position: absolute;
+    top: -56px;
+    left: 200px;
+}
+
+.input input {
+    width: 300px;
+    height: 30px;
+    border-radius: 5px;
+    border: none;
+    padding: 5px;
+}
+
+.input button {
+    width: 80px;
+    height: 40px;
+    border-radius: 5px;
+    border: none;
+    background-color: black;
+    color: orange;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+.main .boxes {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    position: absolute;
+    bottom: 20px;
+    left: 10px;
+
+
+
+}
+
+.main .boxes .box {
+    width: 300px;
+    height: 250px;
+    /* border: 2px solid transparent; */
+    border-radius: 15px;
+    background-image: url('resultbg.png');
+    background-size: 100% 100%;
+  
+}
+
+.main .boxes .box b {
+    font-size: 1.5rem;
+    color: orange;
+    display: flex;
+    justify-content: center;
+    padding-top: 10px;
+}
+
+
+.main .boxes .box #temp_inner p{
+    font-size: 1rem;
+    color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 20px;
+    font-style: italic;
+    
+}
+.main .boxes .box #humidity_inner p{
+    font-size: 1rem;
+    color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 20px;
+    font-style: italic;
+    
+}
+.main .boxes .box #description_inner {
+    font-size: 1rem;
+    color: black;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    /* border: 1px solid black; */
+    align-items: center;
+    gap: 10px;
+    margin-top: 60px;
+    font-style: italic;
+}
+#description{
+    transition: background-image 1.5s ease-in-out,filter 0.5s ease-in-out;
+}
+
+
+@media(max-width:700px){
+    body{
+        height: auto;
+        background-image: url('bgmobile.jpg');
+        background-size: cover;
+        background-repeat: no-repeat;
+
+    }
+    .navbar{
+        justify-content: space-between;
+        
+
+    }
+    .navbar .logo h2{
+        font-size: large;
+    }
+    .navbar .navlinks ul{
+        gap: 10px;
+    }
+    .navbar .navlinks ul li a{
+        font-size: small;
+    }
+    .container .input{
+        height: auto;
+        width: auto;
+        position: absolute;
+        top: 1vh;
+        left: 13vw;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: row;
+        gap: 2vh;
+        /* margin-top: 7vh; */
+        /* border: 2px solid black; */
+        z-index: 1;
+    }
+    .input input{
+        width: 50vw;
+    }
+    .input button{
+        width: 20vw;
+    }
+    .main .boxes{
+        flex-direction: column;
+        gap: 1vh;
+        position: static;
+        margin-top: 5vh;
+        opacity: 1;
+
+    }
+    .main .boxes .box{
+        width: 70vw;
+        height: 200px;
+        
+    }
+    .main .boxes .box b{
+        font-size: medium;
+    }
+    .main .boxes .box #temp_inner ,.main .boxes .box #humidity_inner {
+        display: flex;
+        flex-direction: column;
+        gap: 1px;
+    }
+    .main .boxes .box #temp_inner p,.main .boxes .box #humidity_inner p{
+        padding-top: 14px;
+        font-size: small;
+    }
+
+}
+@media(max-width:102)
